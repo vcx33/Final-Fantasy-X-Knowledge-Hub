@@ -30,3 +30,18 @@ During penance's battle the airship's door is gone during the first phase. The g
 
 WIDESCREEN BUGS
 Seymour has a deformed face and hands during the wedding cutscene
+
+
+FPU BUGS
+
+numerous meshes are slightly out of place such as doors or skyboxes (set EE rounding to nearest or chop/zero)
+mt gagazet cave lines on floor near savepoint before leaving cave to zanarkand (set EE rounding to nearest or chop/zero)
+airship bridge before fighting sin for the first time hymn of the fayth starts playing, camera doesnt focus on yuna (set ee rounding mode to negative and ee division rounding mode to chop/zero)
+omega ruins lift, tidus falls through before jumping (set ee rounding mode to negative and ee division rounding mode to negative or chop/zero)
+
+yojimbo flickering cloak (set vu0 clamping mode to extra or extra+preserve sign while EE clamping mode is set to full)
+characters and enemies face the wrong way during battle (set ee clamping mode to full)
+reverse controls in some areas (set ee clamping mode to full)
+tidus turns invisible after moving the pedestal into place in the besaid cloister of trials (set ee rounding mode to positive, negative or nearest)
+cid walks in place during the airship takeoff cutscene in home (set ee rounding mode to positive or set ee rounding mode to negative and ee division rounding to chop/zero)
+tidus besaid beach blitzball and camera in wrong position (set ee division rounding to nearest)
